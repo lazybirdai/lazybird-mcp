@@ -21,8 +21,8 @@ The assistant never sees your password, payment details or API keys.
 
 | Tool | What it does |
 |---|---|
-| `search_voices` | Find a voice in the library of 500+ AI voices in 150+ languages and accents, plus your own cloned or designed voices. Filter by words (name, accent, style, use case), language and gender. Returns preview audio links. |
-| `generate_speech` | Turn a script into a ready-to-use MP3 in the voice you choose. |
+| `search_voices` | Find a voice in the library of 500+ AI voices in 150+ languages and accents, plus your own cloned or designed voices and the ones your team shares. Filter by words (name, accent, style, use case), language and gender. Returns preview audio links. |
+| `generate_speech` | Turn a script into a ready-to-use MP3 in the voice you choose. Every voice can speak every language: ask for the language or accent you want. |
 | `design_voice` | Create a new voice from a description such as age, accent, tone and energy, and hear a sample line. |
 | `save_voice` | Add a designed voice to your library, or clone one from a clear 10–60 second recording of a single speaker. Only clone voices you have the right to use. |
 | `get_account` | See your plan and how many characters you have left. |
