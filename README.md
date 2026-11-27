@@ -2,9 +2,9 @@
 
 <img src="assets/logo.png" alt="Lazybird" width="96" align="right">
 
-Make voiceovers from ChatGPT, Claude, GitHub Copilot and other MCP clients: search 500+ voices, generate MP3s, and design or clone voices. Sign in with OAuth, free to start.
+Make voiceovers from ChatGPT, Claude, GitHub Copilot and other MCP clients: realistic AI voices in 80 languages: generate MP3s, design a voice from a sentence, or clone your own. Sign in with OAuth, free to start.
 
-[Lazybird](https://lazybird.app) is an AI voiceover generator with 500+ voices in 150+ languages, voice cloning and a text to speech API. The free plan includes 10,000 credits a month.
+[Lazybird](https://lazybird.app) is an AI voiceover generator with realistic voices in 80 languages, voice cloning, voice design and a text to speech API. The free plan gives you 3,000 credits to start.
 
 This is a hosted (remote) MCP server, so there is nothing to install or run. This repository documents it.
 
@@ -21,7 +21,7 @@ The assistant never sees your password, payment details or API keys.
 
 | Tool | What it does |
 |---|---|
-| `search_voices` | Find a voice in the library of 500+ AI voices in 150+ languages and accents, plus your own cloned or designed voices and the ones your team shares. Filter by words (name, accent, style, use case), language and gender. Returns preview audio links. |
+| `search_voices` | Find a realistic AI voice in 80 languages, plus your own cloned or designed voices and the ones your team shares. Filter by words (name, accent, style, use case), language and gender. Returns preview audio links. |
 | `generate_speech` | Turn a script into a ready-to-use MP3 in the voice you choose. Every voice can speak every language: ask for the language or accent you want. |
 | `design_voice` | Create a new voice from a description such as age, accent, tone and energy, and hear a sample line. |
 | `save_voice` | Add a designed voice to your library, or clone one from a clear 10–60 second recording of a single speaker. Only clone voices you have the right to use. |
